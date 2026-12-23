@@ -54,9 +54,11 @@ An end-to-end online ordering platform with a documented architecture.
 - **Django MVC** backend with server-rendered templates (DTL)
 - **Architecture documented** with high-level design diagrams in Mermaid
 - **Maps integration** with OpenStreetMap for delivery locations
-- Responsive frontend built with Bootstrap 4 and jQuery
+- **Deployment:** Docker Compose with gunicorn and PostgreSQL, published over HTTPS through a Cloudflare Tunnel without opening any ports
+- **Security:** order totals computed server-side, a non-root app container, checked image uploads, and HTTPS-only session and CSRF cookies
+- **Responsive frontend** built with Bootstrap 5, in Portuguese and English
 
-`Python` `Django` `SQLite` `Bootstrap` `OpenStreetMap`
+`Python` `Django` `PostgreSQL` `Docker` `Cloudflare Tunnel` `Bootstrap` `OpenStreetMap`
 
 ---
 
