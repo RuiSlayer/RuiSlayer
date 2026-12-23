@@ -2,8 +2,6 @@
   <img src="banner.png" alt="Rui Costa: systems, networks and security" width="100%" />
 </p>
 
-# Hi, I'm Rui 👋
-
 **software developer in Lisbon.** I like knowing what happens under the hood: how a shell turns text into running processes, how file descriptors move data between them, where memory goes and when it comes back.
 
 I'm training at **42 Lisbon**, a peer-to-peer school with no teachers and no lectures, and studying at **ISTA – Iscte**. At 42, every project starts from a blank file and a spec, and it only counts once other engineers have reviewed and defended it line by line. That's how I learned to work out problems on my own, read the man pages, and explain my design decisions.
@@ -65,6 +63,18 @@ A working command interpreter built from scratch on POSIX APIs.
 - **Memory management:** manual allocation across the whole parse → execute lifecycle, without leaks
 
 `C` `POSIX` `Unix processes` `Signals`
+
+---
+
+### 🍝 [Philosophers](https://github.com/RuiSlayer/Philosophers): the dining philosophers problem in C
+A concurrency simulation where every philosopher is a thread competing for shared forks.
+- **Threads:** one `pthread` per philosopher, plus a monitor thread that watches for starvation
+- **Synchronization:** a mutex per fork and mutex-protected shared state, so there are no data races
+- **Deadlock avoidance:** even and odd philosophers pick up their forks in opposite order
+- **Timing and output:** death reported within 10 ms, and a shared lock so log lines never overlap
+- **Debugging:** data races tracked down with ThreadSanitizer (`-fsanitize=thread`)
+
+`C` `pthreads` `Mutexes` `Concurrency`
 
 ---
 
