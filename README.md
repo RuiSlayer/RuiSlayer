@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Rui Costa: systems, networks and security" width="100%" />
+</p>
+
 # Hi, I'm Rui 👋
 
 **software developer in Lisbon.** I like knowing what happens under the hood: how a shell turns text into running processes, how file descriptors move data between them, where memory goes and when it comes back.
@@ -33,14 +37,25 @@ My core is **C and Bash on Linux**, but I've also built and delivered complete a
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="debian logo"  />
   <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/archlinux/archlinux-original.svg" height="40" alt="arch logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" height="40" alt="arch logo"  />
   <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
   <img width="12" />
 </div>
 
 
 ## Featured projects
+
+### 🍕 [Pizzaria Marquês](https://github.com/RuiSlayer/pizzariaMarques): a full-stack e-commerce application
+An end-to-end online ordering platform with a documented architecture.
+- **Django MVC** backend with server-rendered templates (DTL)
+- **Architecture documented** with high-level design diagrams in Mermaid
+- **Maps integration** with OpenStreetMap for delivery locations
+- Responsive frontend built with Bootstrap 4 and jQuery
+
+`Python` `Django` `SQLite` `Bootstrap` `OpenStreetMap`
+
+---
 
 ### 🐚 [miniShell](https://github.com/RuiSlayer/miniShell): a UNIX shell in C, modeled after Bash
 A working command interpreter built from scratch on POSIX APIs.
@@ -61,17 +76,6 @@ A desktop game with its own 2D rendering, built to practice solid object-oriente
 
 `Java 17` `Swing` `Gradle` `OOP` `Design patterns`
 
----
-
-### 🍕 [Pizzaria Marques](https://github.com/RuiSlayer/pizzariaMarques): a full-stack e-commerce application
-An end-to-end online ordering platform with a documented architecture.
-- **Django MVC** backend with server-rendered templates (DTL)
-- **Architecture documented** with high-level design diagrams in Mermaid
-- **Maps integration** with OpenStreetMap for delivery locations
-- Responsive frontend built with Bootstrap 4 and jQuery
-
-`Python` `Django` `SQLite` `Bootstrap` `OpenStreetMap`
-
 ## Tech
 
 - **Languages:** C · Bash · Java · Python · Rust (learning)
@@ -81,4 +85,4 @@ An end-to-end online ordering platform with a documented architecture.
 
 ## Off the clock
 
-Proud owner of a homelab: A **Mini pc running Proxmox**, where I break, fix and self-host things just to see how they work. Ask me about it, I *will* talk your ears off.
+Proud owner of a homelab: a **mini PC running Proxmox** and a **router running custom firmware**, both managed by me, where I break, fix and self-host things just to see how they work. Ask me about it, I *will* talk your ears off.
