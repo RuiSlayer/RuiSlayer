@@ -2,11 +2,16 @@
   <img src="banner.png" alt="Rui Costa: systems, networks and security" width="100%" />
 </p>
 
-**software developer in Lisbon.** I like knowing what happens under the hood: how a shell turns text into running processes, how file descriptors move data between them, where memory goes and when it comes back.
+I'm a **software developer in Lisbon** with a strong interest in **security**, looking for a junior role in **backend, systems or application security**.
 
-I'm training at **42 Lisbon**, a peer-to-peer school with no teachers and no lectures, and studying at **ISTA – Iscte**. At 42, every project starts from a blank file and a spec, and it only counts once other engineers have reviewed and defended it line by line. That's how I learned to work out problems on my own, read the man pages, and explain my design decisions.
+I like knowing what happens under the hood: how a shell turns text into running processes, where memory goes and when it comes back. Knowing how a system works is also how you see where it breaks, and that's what pulled me towards security.
 
-My core is **C and Bash on Linux**, but I've also built and delivered complete applications in **Java** and **Python/Django**. I'm comfortable from the syscall level up to the UI.
+- **Development:** C and Bash on Linux at the core, plus complete applications in Java and Python/Django
+- **Security:** traffic analysis with Wireshark and an email spoofing exercise in my networking courses, and a homelab where I segment, firewall and harden my own network
+- **Education:** systems programming at **42 Lisbon**, where other students review every project and I have to defend my code, and Computer Science and Business Management at **Iscte** (in progress)
+- **Before this:** several years in technology sales, most recently at **Lenovo**, so I'm used to explaining technical things to people who aren't technical
+
+**Next up:** an application security review of my own web app, Pizzaria Marquês.
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
@@ -17,21 +22,21 @@ My core is **C and Bash on Linux**, but I've also built and delivered complete a
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
+  <img src="https://cdn.simpleicons.org/django/44B78B" height="40" alt="django logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/wireshark" height="40" alt="wireshark logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/proxmox" height="40" alt="proxmox logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/tailscale/808080" height="40" alt="tailscale logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/cloudflare" height="40" alt="cloudflare logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="debian logo"  />
   <img width="12" />
@@ -86,13 +91,14 @@ A desktop game with its own 2D rendering, built to practice solid object-oriente
 
 `Java 17` `Swing` `Gradle` `OOP` `Design patterns`
 
-## Tech
+## Homelab
 
-- **Languages:** C · Bash · Java · Python · Rust (learning)
-- **Systems:** POSIX APIs · processes & signals · file descriptors & I/O · memory management · concurrency
-- **Web:** Django · SQLite · HTML/CSS · Bootstrap · jQuery
-- **Tooling:** Linux (Debian, Fedora, Arch) · Git · Make · Gradle · GDB · Valgrind · terminal-first workflow
+Proud owner of a homelab: a **mini PC running Proxmox** and a **router running custom firmware**, both managed by me. It's where I practice securing a network I actually own, and where I break, fix and self-host things just to see how they work.
 
-## Off the clock
-
-Proud owner of a homelab: a **mini PC running Proxmox** and a **router running custom firmware**, both managed by me, where I break, fix and self-host things just to see how they work. Ask me about it, I *will* talk your ears off.
+- **Network segmentation:** VLANs that keep lab, personal and untrusted devices apart
+- **Firewall:** my own rules on the router, controlling what each network can reach
+- **Remote access:** Tailscale instead of opening ports to the internet
+- **DNS filtering:** blocking ads, trackers and known malicious domains for the whole network
+- **Hardening:** SSH key authentication, no root login, unprivileged containers, regular updates
+- **Monitoring:** logs and service monitoring, so I notice when something changes
+- **Backups:** scheduled backups and snapshots of containers and VMs
